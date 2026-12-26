@@ -7,6 +7,6 @@ public class Loan {
 private String name;
 
 
-private String lastName;
+private  String lastName;
 
 }
